@@ -1,0 +1,1 @@
+To design electromechanical lock  for  car door , by using the battery as source of power which  has autolock features, water resistant ,  digital display and  antitheft features  like navigation the design  made of acrylic sheets and DC motor is used. The design should be userfriendly
